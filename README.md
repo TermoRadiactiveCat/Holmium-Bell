@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>Holmium Bell</h1>
+  <h1>Holmium Bell v1.0.4</h1>
   <p><b>A fast, minimalist, Windows-only commercial file manager built with Python & PySide2.</b></p>
 
   <p>
