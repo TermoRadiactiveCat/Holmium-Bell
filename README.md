@@ -54,7 +54,7 @@
 - **Advanced Drag & Drop** — Custom "ghost" visualization with `Ctrl` support for copying.
 - **FTP Client** — Direct connection to your smartphone with support FTP/FTPS/SFTP protocols.
 - **HACM/ACM (YPACMv2)** — Custom access color marking for system folders and files (*Settings → Enable ACM*).
-- **Bulk Rename** - Bulk renaming of files using a template.
+- **Bulk Rename** - Bulk renaming for selected files group with support templates.
 
 ### 📦 Installation & Usage
 1. Go to the [Releases](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases) page.
@@ -98,7 +98,7 @@ For commercial licensing inquiries, bug reports, or feature requests:
   <img src="docs/screenshots/holmium-search.png" alt="Поиск в Holmium" width="800"/>
   <img src="docs/screenshots/holmium-settings.png" alt="Настройки Holmium" width="800"/>
   <img src="docs/screenshots/holmium-winsxs.png" alt="Holmium WinSxS" width="800"/>
-  <p><i>Тёмная/светлая тема в стиле VSCode Dark+/VSCode Light+, функционал в духе Total Commander.</i></p>
+  <p><i>Тёмная и светлая тема в стиле VSCode Dark+/VSCode Light+, функционал в духе Total Commander.</i></p>
 </div>
 
 ### Что нового в версии 1.0.3:
@@ -114,7 +114,7 @@ For commercial licensing inquiries, bug reports, or feature requests:
 - **Продвинутый Drag & Drop** — Собственная визуализация «призрака» файла с поддержкой `Ctrl` для копирования.
 - **FTP-клиент** — Прямое подключение к смартфону: протоколы FTP/FTPS/SFTP.
 - **HACM/ACM (YPACMv2)** — Пользовательская цветовая маркировка прав доступа для системных папок и файлов (*Настройки → Включить ACM*).
-- **Массовое переименовывание** - позволяет переименовывать группу выделенных файлов по заданному шаблону.
+- **Групповая замена (Bulk Renaming)** - Групповое переименовывание выделенных файлов, по заданным шаблонам.
 
 ### 📦 Установка и использование
 1. Перейдите на страницу [Релизов](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases).
