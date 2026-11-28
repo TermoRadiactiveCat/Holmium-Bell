@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>Holmium File Explorer</h1>
+  <h1>Holmium Bell</h1>
   <p><b>A fast, minimalist, Windows-only commercial file manager built with Python & PySide2.</b></p>
 
   <p>
@@ -11,8 +11,8 @@
   </a>
 
   <!-- БЕЙДЖИ -->
-  <a href="https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases">
-    <img src="https://img.shields.io/badge/Version-1.0.3-blue.svg" alt="Version">
+  <a href="https://github.com/TermoRadiactiveCat/Holmium-Bell/releases">
+    <img src="https://img.shields.io/badge/Version-1.0.4-blue.svg" alt="Version">
   </a>
   <a href="https://www.python.org/">
     <img src="https://img.shields.io/badge/Python-3.8%2B-blue.svg" alt="Python">
@@ -57,14 +57,15 @@
 - **Bulk Rename** - Bulk renaming of files using a template.
 
 ### 📦 Installation & Usage
-1. Go to the [Releases](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases) page.
+1. Go to the [Releases](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases) page.
 2. Download the latest `Holmium.zip` archive and extract it to any convenient folder.
 3. Run `Holmium.exe`. **No Python installation is required.**
 
 ### Previous versions:
-1. [Holmium Bell v1.0.0](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases/v1.0.0)
-2. [Holmium Bell v1.0.1](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases/v1.0.1)
-3. [Holmium Bell v1.0.2](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases/v1.0.2)
+1. [Holmium Bell v1.0.0](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.0)
+2. [Holmium Bell v1.0.1](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.1)
+3. [Holmium Bell v1.0.2](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.2)
+4. [Holmium Bell v1.0.3](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.3)
 
 > **Note for macOS/Linux:** Not supported. The primary target is Windows 7/8/10/11.
 
@@ -83,7 +84,7 @@ In accordance with the LGPL-3.0, users have the right to replace the PySide2 lib
 
 ### ✉️ Contact
 For commercial licensing inquiries, bug reports, or feature requests:
-- **GitHub Issues:** [Create an issue](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/issues)
+- **GitHub Issues:** [Create an issue](https://github.com/TermoRadiactiveCat/Holmium-Bell/issues)
 - **Email:** [verrysillvereagle@gmail.com](mailto:verrysillvereagle@gmail.com)
 
 ---
@@ -116,14 +117,15 @@ For commercial licensing inquiries, bug reports, or feature requests:
 - **Массовое переименовывание** - позволяет переименовывать группу выделенных файлов по заданному шаблону.
 
 ### 📦 Установка и использование
-1. Перейдите на страницу [Релизов](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases).
+1. Перейдите на страницу [Релизов](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases).
 2. Скачайте последний архив `Holmium.zip` и распакуйте его в любую удобную папку.
 3. Запустите `Holmium.exe`. **Установка Python не требуется.**
 
 ### Предыдущие версии:
-1. [Holmium Bell v1.0.0](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases/v1.0.0)
-2. [Holmium Bell v1.0.1](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases/v1.0.1)
-3. [Holmium Bell v1.0.2](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/releases/v1.0.2)
+1. [Holmium Bell v1.0.0](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.0)
+2. [Holmium Bell v1.0.1](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.1)
+3. [Holmium Bell v1.0.2](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.2)
+4. [Holmium Bell v1.0.3](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.3)
 
 > **Примечание для macOS/Linux:** Не поддерживается. Основная цель — Windows 7/8/10/11.
 
@@ -143,7 +145,7 @@ Holmium — это **проприетарное коммерческое про�
 
 ### ✉️ Контакты
 По вопросам коммерческого лицензирования, сообщениям об ошибках или запросам функций:
-- **GitHub Issues:** [Создать issue](https://github.com/TermoRadiactiveCat/Holmium-File-Explorer/issues)
+- **GitHub Issues:** [Создать issue](https://github.com/TermoRadiactiveCat/Holmium-Bell/issues)
 - **Email:** [verrysillvereagle@gmail.com](mailto:verrysillvereagle@gmail.com)
 
 ---
