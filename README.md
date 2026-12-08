@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>Holmium Bell v1.0.4</h1>
+  <h1>Holmium Bell v1.0.5</h1>
   <p><b>A fast, minimalist, Windows-only commercial file manager built with Python & PySide2.</b></p>
 
   <p>
@@ -12,7 +12,7 @@
 
   <!-- БЕЙДЖИ -->
   <a href="https://github.com/TermoRadiactiveCat/Holmium-Bell/releases">
-    <img src="https://img.shields.io/badge/Version-1.0.4-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-1.0.5-blue.svg" alt="Version">
   </a>
   <a href="https://www.python.org/">
     <img src="https://img.shields.io/badge/Python-3.8%2B-blue.svg" alt="Python">
@@ -41,8 +41,8 @@
   <p><i>VSCode Dark+/VSCode Light+ like theme and TC like functional.</i></p>
 </div>
 
-### What's new in version 1.0.3:
-- **Light theme** - Support VSCode Light+ style.
+### What's new in version 1.0.5:
+- **Media Transfer Protocol (MTP)** - Connecting with smartphone troughting USB cabel.
 
 ### ✨ Key Features
 - **Blazing Fast** — Instant folder opening with tens of thousands of files (built on QListView + background threads).
@@ -53,6 +53,7 @@
 - **Text Editor** — Built-in editor with syntax highlighting for Python & JSON. Other languages will be supported later.
 - **Advanced Drag & Drop** — Custom "ghost" visualization with `Ctrl` support for copying.
 - **FTP Client** — Direct connection to your smartphone with support FTP/FTPS/SFTP protocols.
+- **Media Transfer Protocol (MTP)** - Connecting with smartphone troughting USB cabel (see ^).
 - **HACM/ACM (YPACMv2)** — Custom access color marking for system folders and files (*Settings → Enable ACM*).
 - **Bulk Rename** - Bulk renaming for selected files group with support templates.
 
@@ -61,11 +62,15 @@
 2. Download the latest `Holmium.zip` archive and extract it to any convenient folder.
 3. Run `Holmium.exe`. **No Python installation is required.**
 
+### Logo:
+1. [Logo](docs/assets/icons/logo/holmium-logo.png)
+
 ### Previous versions:
 1. [Holmium Bell v1.0.0](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.0)
 2. [Holmium Bell v1.0.1](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.1)
 3. [Holmium Bell v1.0.2](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.2)
 4. [Holmium Bell v1.0.3](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.3)
+5. [Holmium Bell v1.0.4](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.4)
 
 > **Note for macOS/Linux:** Not supported. The primary target is Windows 7/8/10/11.
 
@@ -101,8 +106,8 @@ For commercial licensing inquiries, bug reports, or feature requests:
   <p><i>Тёмная и светлая тема в стиле VSCode Dark+/VSCode Light+, функционал в духе Total Commander.</i></p>
 </div>
 
-### Что нового в версии 1.0.3:
-- **Светлая тема** - Добавлена светлая тема в стиле VSCode Light+.
+### Что нового в версии 1.0.5:
+- **Протокол передачи данных (MTP)** - Соединение со смартфоном через USB кабель.
 
 ### ✨ Ключевые возможности
 - **Молниеносная скорость** — Мгновенное открытие папок с десятками тысяч файлов (на базе QListView и фоновых потоков).
@@ -113,6 +118,7 @@ For commercial licensing inquiries, bug reports, or feature requests:
 - **Текстовый редактор** — Встроенный редактор с подсветкой синтаксиса для Python и JSON. Другие языки будут добавлены позже.
 - **Продвинутый Drag & Drop** — Собственная визуализация «призрака» файла с поддержкой `Ctrl` для копирования.
 - **FTP-клиент** — Прямое подключение к смартфону: протоколы FTP/FTPS/SFTP.
+- **Протокол передачи данных (MTP)** - Соединение со смартфоном через USB кабель (см. ^).
 - **HACM/ACM (YPACMv2)** — Пользовательская цветовая маркировка прав доступа для системных папок и файлов (*Настройки → Включить ACM*).
 - **Групповая замена (Bulk Renaming)** - Групповое переименовывание выделенных файлов, по заданным шаблонам.
 
@@ -121,11 +127,15 @@ For commercial licensing inquiries, bug reports, or feature requests:
 2. Скачайте последний архив `Holmium.zip` и распакуйте его в любую удобную папку.
 3. Запустите `Holmium.exe`. **Установка Python не требуется.**
 
+### Логотип:
+1. [Logo](docs/assets/icons/logo/holmium-logo.png)
+
 ### Предыдущие версии:
 1. [Holmium Bell v1.0.0](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.0)
 2. [Holmium Bell v1.0.1](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.1)
 3. [Holmium Bell v1.0.2](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.2)
 4. [Holmium Bell v1.0.3](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.3)
+5. [Holmium Bell v1.0.4](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.4)
 
 > **Примечание для macOS/Linux:** Не поддерживается. Основная цель — Windows 7/8/10/11.
 
