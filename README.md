@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>Holmium Bell v1.0.6</h1>
+  <h1>Holmium Bell v1.0.7</h1>
   <p><b>A fast, minimalist, Windows-only commercial file manager built with Python & PySide2.</b></p>
 
   <p>
@@ -12,7 +12,7 @@
 
   <!-- БЕЙДЖИ -->
   <a href="https://github.com/TermoRadiactiveCat/Holmium-Bell/releases">
-    <img src="https://img.shields.io/badge/Version-1.0.6-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-1.0.7-blue.svg" alt="Version">
   </a>
   <a href="https://www.python.org/">
     <img src="https://img.shields.io/badge/Python-3.8%2B-blue.svg" alt="Python">
@@ -41,16 +41,15 @@
   <p><i>VSCode Dark+/VSCode Light+ like theme and TC like functional.</i></p>
 </div>
 
-### What's new in version 1.0.6:
-- **TAR Archive Compressor** - Added TAR Archive Compressor with a select: .tar, .tar.gz, .tar.bz2, .tar.xz formats.
-- **FTP-Client** - Added DNS Resolving and IPv4/IPv6 IP-addresses support.
+### What's new in version 1.0.7:
+- **7-Zip** - Added support 7-Zip archive compressor/extractor.
 
 ### ✨ Key Features
 - **Blazing Fast** — Instant folder opening with tens of thousands of files (built on QListView + background threads).
 - **Tabs & History** — Multiple tabs with independent navigation history.
 - **Built-in Search** — Recursive search by mask (`r_*.ext`, `r_**.ext`, `search .ext`, `search .ext --recursive`) without relying on the heavy Windows indexer.
 - **Command Palette** — Invoke system windows and commands via `holmium://settings`, `holmium://about`, `holmium://search ...`, `holmium://ftp`.
-- **Archive Handling** — Built-in packing/unpacking ZIP, RAR (unpacking-only), TAR (.tar, .tar.gz, .tar.bz2, .tar.xz) with a progress bar.
+- **Archive Handling** — Built-in packing/unpacking ZIP/7-Zip, RAR (unpacking-only), TAR (.tar, .tar.gz, .tar.bz2, .tar.xz) with a progress bar.
 - **Text Editor** — Built-in editor with syntax highlighting for Python & JSON. Other languages will be supported later.
 - **Advanced Drag & Drop** — Custom "ghost" visualization with `Ctrl` support for copying.
 - **FTP Client** — Transfering files between PC and smartphone with support FTP/FTPS/SFTP protocols, support DNS, IPv4/IPv6.
@@ -73,6 +72,7 @@
 4. [Holmium Bell v1.0.3](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.3)
 5. [Holmium Bell v1.0.4](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.4)
 6. [Holmium Bell v1.0.5](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.5)
+7. [Holmium Bell v1.0.6](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.6)
 
 > **Note for macOS/Linux:** Not supported. The primary target is Windows 7/8/10/11.
 
@@ -108,16 +108,15 @@ For commercial licensing inquiries, bug reports, or feature requests:
   <p><i>Тёмная и светлая тема в стиле VSCode Dark+/VSCode Light+, функционал в духе Total Commander.</i></p>
 </div>
 
-### Что нового в версии 1.0.6:
-- **TAR упаковщик** - Добавлена возможность сборки TAR архивов, с выбором режима сжатия: .tar, .tar.gz, .tar.bz2, .tar.xz.
-- **FTP-клиент** - Добавлена поддержка DNS-резолвинга, а также поддержка IPv4/IPv6 IP-адресов.
+### Что нового в версии 1.0.7:
+- **7-Zip** - Добавлена возможность сборки 7-Zip архивов, в дополнение к стандартному ZIP.
 
 ### ✨ Ключевые возможности
 - **Молниеносная скорость** — Мгновенное открытие папок с десятками тысяч файлов (на базе QListView и фоновых потоков).
 - **Вкладки и история** — Несколько вкладок с независимой историей навигации.
 - **Встроенный поиск** — Рекурсивный поиск по маске (`r_*.ext`, `r_**.ext`, `search .ext`, `search .ext --recursive`) без использования тяжелого индексатора Windows.
 - **Командная палитра** — Вызов системных окон и команд через `holmium://settings`, `holmium://about`, `holmium://search ...`, `holmium://ftp`.
-- **Работа с архивами** — Встроенная упаковка/распаковка ZIP/TAR, распаковка RAR с индикатором прогресса.
+- **Работа с архивами** — Встроенная упаковка/распаковка ZIP/7-Zip/TAR, распаковка RAR с индикатором прогресса.
 - **Текстовый редактор** — Встроенный редактор с подсветкой синтаксиса для Python и JSON. Другие языки будут добавлены позже.
 - **Продвинутый Drag & Drop** — Собственная визуализация «призрака» файла с поддержкой `Ctrl` для копирования.
 - **FTP-клиент** — Передача файлов между ПК и телефоном, поддержка протоколов FTP/FTPS/SFTP, и DNS/IPv4/IPv6.
@@ -140,6 +139,7 @@ For commercial licensing inquiries, bug reports, or feature requests:
 4. [Holmium Bell v1.0.3](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.3)
 5. [Holmium Bell v1.0.4](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.4)
 6. [Holmium Bell v1.0.5](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.5)
+7. [Holmium Bell v1.0.6](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.6)
 
 > **Примечание для macOS/Linux:** Не поддерживается. Основная цель — Windows 7/8/10/11.
 
