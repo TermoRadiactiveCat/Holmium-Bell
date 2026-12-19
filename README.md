@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>Holmium Bell v1.0.7</h1>
+  <h1>Holmium Bell v1.0.8</h1>
   <p><b>A fast, minimalist, Windows-only commercial file manager built with Python & PySide2.</b></p>
 
   <p>
@@ -12,7 +12,7 @@
 
   <!-- БЕЙДЖИ -->
   <a href="https://github.com/TermoRadiactiveCat/Holmium-Bell/releases">
-    <img src="https://img.shields.io/badge/Version-1.0.7-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-1.0.8-blue.svg" alt="Version">
   </a>
   <a href="https://www.python.org/">
     <img src="https://img.shields.io/badge/Python-3.8%2B-blue.svg" alt="Python">
@@ -41,8 +41,8 @@
   <p><i>VSCode Dark+/VSCode Light+ like theme and TC like functional.</i></p>
 </div>
 
-### What's new in version 1.0.7:
-- **7-Zip** - Added support 7-Zip archive compressor/extractor.
+### What's new in version 1.0.8:
+- **WinMTP** - Using the built-in `winmtp` library allows you to quickly copy, move, or delete folders and files between a phone and a PC, all within a single session. You can download the library at https://pypi.org/project/WinMTP/0.1.3 or git clone from https://github.com/TermoRadiactiveCat/python-winmtp.git.
 
 ### ✨ Key Features
 - **Blazing Fast** — Instant folder opening with tens of thousands of files (built on QListView + background threads).
@@ -73,6 +73,7 @@
 5. [Holmium Bell v1.0.4](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.4)
 6. [Holmium Bell v1.0.5](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.5)
 7. [Holmium Bell v1.0.6](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.6)
+8. [Holmium Bell v1.0.7](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.7)
 
 > **Note for macOS/Linux:** Not supported. The primary target is Windows 7/8/10/11.
 
@@ -108,8 +109,8 @@ For commercial licensing inquiries, bug reports, or feature requests:
   <p><i>Тёмная и светлая тема в стиле VSCode Dark+/VSCode Light+, функционал в духе Total Commander.</i></p>
 </div>
 
-### Что нового в версии 1.0.7:
-- **7-Zip** - Добавлена возможность сборки 7-Zip архивов, в дополнение к стандартному ZIP.
+### Что нового в версии 1.0.8:
+- **WinMTP** - Использование встроенной библиотеки winmtp позволяет быстро копировать, перемещать, удалять папки и файлы между телефоном и ПК всего за одну сессию. Скачать библиотеку можно по ссылке: https://pypi.org/project/WinMTP/0.1.3 или клонировать по ссылке https://github.com/TermoRadiactiveCat/python-winmtp.git.
 
 ### ✨ Ключевые возможности
 - **Молниеносная скорость** — Мгновенное открытие папок с десятками тысяч файлов (на базе QListView и фоновых потоков).
@@ -140,6 +141,7 @@ For commercial licensing inquiries, bug reports, or feature requests:
 5. [Holmium Bell v1.0.4](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.4)
 6. [Holmium Bell v1.0.5](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.5)
 7. [Holmium Bell v1.0.6](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.6)
+8. [Holmium Bell v1.0.7](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.7)
 
 > **Примечание для macOS/Linux:** Не поддерживается. Основная цель — Windows 7/8/10/11.
 
