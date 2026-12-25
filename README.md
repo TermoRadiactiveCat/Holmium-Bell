@@ -42,7 +42,7 @@
 </div>
 
 ### What's new in version 1.0.8:
-- **WinMTP** - Using the built-in `winmtp` library allows you to quickly copy, move, or delete folders and files between a phone and a PC, all within a single session. You can download the library at https://pypi.org/project/WinMTP/0.1.4 or git clone from https://github.com/TermoRadiactiveCat/python-winmtp.git.
+- **WinMTP** - Using the built-in `winmtp` library allows you to quickly copy, move, or delete folders and files between a phone and a PC, all within a single session. You can download the library at https://pypi.org/project/WinMTP or git clone from https://github.com/TermoRadiactiveCat/python-winmtp.git.
 
 ### ✨ Key Features
 - **Blazing Fast** — Instant folder opening with tens of thousands of files (built on QListView + background threads).
@@ -110,7 +110,7 @@ For commercial licensing inquiries, bug reports, or feature requests:
 </div>
 
 ### Что нового в версии 1.0.8:
-- **WinMTP** - Использование встроенной библиотеки winmtp позволяет быстро копировать, перемещать, удалять папки и файлы между телефоном и ПК всего за одну сессию. Скачать библиотеку можно по ссылке: https://pypi.org/project/WinMTP/0.1.4 или клонировать по ссылке https://github.com/TermoRadiactiveCat/python-winmtp.git.
+- **WinMTP** - Использование встроенной библиотеки winmtp позволяет быстро копировать, перемещать, удалять папки и файлы между телефоном и ПК всего за одну сессию. Скачать библиотеку можно по ссылке: https://pypi.org/project/WinMTP или клонировать по ссылке https://github.com/TermoRadiactiveCat/python-winmtp.git.
 
 ### ✨ Ключевые возможности
 - **Молниеносная скорость** — Мгновенное открытие папок с десятками тысяч файлов (на базе QListView и фоновых потоков).
