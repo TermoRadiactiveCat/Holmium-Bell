@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>Holmium Bell v1.0.8</h1>
+  <h1>Holmium Bell v1.0.8 (micro update 01A56)</h1>
   <p><b>A fast, minimalist, Windows-only commercial file manager built with Python & PySide2.</b></p>
 
   <p>
@@ -42,7 +42,10 @@
 </div>
 
 ### What's new in version 1.0.8:
-- **WinMTP** - Using the built-in `winmtp` library allows you to quickly copy, move, or delete folders and files between a phone and a PC, all within a single session. You can download the library at https://pypi.org/project/WinMTP/0.1.3 or git clone from https://github.com/TermoRadiactiveCat/python-winmtp.git.
+- **WinMTP** - Using the built-in `winmtp` library allows you to quickly copy, move, or delete folders and files between a phone and a PC, all within a single session. You can download the library at https://pypi.org/project/WinMTP or git clone from https://github.com/TermoRadiactiveCat/python-winmtp.git.
+- **File (Content) Search** - A search system (Ctrl+Shift+S) for finding occurrences of entereted text on inner file data, has been implemented and integrated into the file redactor. Navigation between matches is performed using the F3 (forward) and Shift+F3 (backward) key combinations.
+- **Redactor Lines Panel** - A side panel that displays the line number for each row in the file editor.
+- **Reset MTP Session** - Ctrl+Shift+R RESET_MTP_SESSION key combination is used to force the termination of COM threads (works only in the event of errors).
 
 ### ✨ Key Features
 - **Blazing Fast** — Instant folder opening with tens of thousands of files (built on QListView + background threads).
@@ -50,12 +53,13 @@
 - **Built-in Search** — Recursive search by mask (`r_*.ext`, `r_**.ext`, `search .ext`, `search .ext --recursive`) without relying on the heavy Windows indexer.
 - **Command Palette** — Invoke system windows and commands via `holmium://settings`, `holmium://about`, `holmium://search ...`, `holmium://ftp`.
 - **Archive Handling** — Built-in packing/unpacking ZIP/7-Zip, RAR (unpacking-only), TAR (.tar, .tar.gz, .tar.bz2, .tar.xz) with a progress bar.
-- **Text Editor** — Built-in editor with syntax highlighting for Python & JSON. Other languages will be supported later.
+- **Text Editor** — Built-in editor with syntax highlighting for Python & JSON. Other languages will be supported later (with lines number panel now).
 - **Advanced Drag & Drop** — Custom "ghost" visualization with `Ctrl` support for copying.
 - **FTP Client** — Transfering files between PC and smartphone with support FTP/FTPS/SFTP protocols, support DNS, IPv4/IPv6.
-- **Media Transfer Protocol (MTP)** - Connecting with smartphone troughting USB cabel (see ^).
+- **Media Transfer Protocol (MTP)** - Connecting with smartphone troughting USB cabel (use Ctrl+Shift+R for force reset COM THREAD).
 - **HACM/ACM (YPACMv2)** — Custom access color marking for system folders and files (*Settings → Enable ACM*).
 - **Bulk Rename** - Bulk renaming for selected files group with support templates.
+- **File (Content) Search** - A search system (Ctrl+Shift+S) for finding occurrences of entereted text has been implemented and integrated into the file redactor. Navigation between matches is performed using the F3 (forward) and Shift+F3 (backward) key combinations.
 
 ### 📦 Installation & Usage
 1. Go to the [Releases](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases) page.
@@ -110,7 +114,10 @@ For commercial licensing inquiries, bug reports, or feature requests:
 </div>
 
 ### Что нового в версии 1.0.8:
-- **WinMTP** - Использование встроенной библиотеки winmtp позволяет быстро копировать, перемещать, удалять папки и файлы между телефоном и ПК всего за одну сессию. Скачать библиотеку можно по ссылке: https://pypi.org/project/WinMTP/0.1.3 или клонировать по ссылке https://github.com/TermoRadiactiveCat/python-winmtp.git.
+- **WinMTP** - Использование встроенной библиотеки winmtp позволяет быстро копировать, перемещать, удалять папки и файлы между телефоном и ПК всего за одну сессию. Скачать библиотеку можно по ссылке: https://pypi.org/project/WinMTP или клонировать по ссылке https://github.com/TermoRadiactiveCat/python-winmtp.git.
+- **Поиск по содержимому** - Поисковая система вхождений на основе введённого текста по внутренним данным файлов, интегрированная в файловый (текстовый) редактор. Навигация (прыжок по выделениям) осуществляется комбинацией клавиш Ctrl+Shift+S (вызов поискового виджета), F3 - вперёд, Shift+F3 - назад.
+- **Нумерация строк (Текстовый редактор)** - Боковая панель с порядковой нумерацией строк в редакторе.
+- **Сброс COM потоков (Reset MTP Session)** - Комбинация клавиш Ctrl+Shift+R для принудительного завершения MTP сессии в случае зависаний, долгих откликов и т.д. Работает только после возникновения ошибок в целях безопасности.
 
 ### ✨ Ключевые возможности
 - **Молниеносная скорость** — Мгновенное открытие папок с десятками тысяч файлов (на базе QListView и фоновых потоков).
@@ -118,12 +125,13 @@ For commercial licensing inquiries, bug reports, or feature requests:
 - **Встроенный поиск** — Рекурсивный поиск по маске (`r_*.ext`, `r_**.ext`, `search .ext`, `search .ext --recursive`) без использования тяжелого индексатора Windows.
 - **Командная палитра** — Вызов системных окон и команд через `holmium://settings`, `holmium://about`, `holmium://search ...`, `holmium://ftp`.
 - **Работа с архивами** — Встроенная упаковка/распаковка ZIP/7-Zip/TAR, распаковка RAR с индикатором прогресса.
-- **Текстовый редактор** — Встроенный редактор с подсветкой синтаксиса для Python и JSON. Другие языки будут добавлены позже.
+- **Текстовый редактор** — Встроенный редактор с подсветкой синтаксиса для Python и JSON. Другие языки будут добавлены позже. Добавлена боковая панель с нумерацией строк.
 - **Продвинутый Drag & Drop** — Собственная визуализация «призрака» файла с поддержкой `Ctrl` для копирования.
 - **FTP-клиент** — Передача файлов между ПК и телефоном, поддержка протоколов FTP/FTPS/SFTP, и DNS/IPv4/IPv6.
-- **Протокол передачи данных (MTP)** - Соединение со смартфоном через USB кабель (см. ^).
+- **Протокол передачи данных (MTP)** - Соединение со смартфоном через USB кабель (при ошибках сессию можно сбросить через RESET_MTP_SESSION).
 - **HACM/ACM (YPACMv2)** — Пользовательская цветовая маркировка прав доступа для системных папок и файлов (*Настройки → Включить ACM*).
 - **Групповая замена (Bulk Renaming)** - Групповое переименовывание выделенных файлов, по заданным шаблонам.
+- **Поиск по содержимому** - Поисковая система вхождений на основе введённого текста по внутренним данным файлов, интегрированная в файловый (текстовый) редактор. Навигация (прыжок по выделениям) осуществляется комбинацией клавиш Ctrl+Shift+S (вызов поискового виджета), F3 - вперёд, Shift+F3 - назад.
 
 ### 📦 Установка и использование
 1. Перейдите на страницу [Релизов](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases).
