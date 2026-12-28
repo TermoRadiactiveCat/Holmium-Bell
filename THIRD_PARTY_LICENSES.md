@@ -689,7 +689,7 @@ SOFTWARE.
 
 ## 13. winmtp
 
-- **Version:** 0.1.3 (bundled with application; see `--hidden-import winmtp` in build configuration)
+- **Version:** 0.1.9 (bundled with application; see `--hidden-import winmtp` in build configuration)
 - **License:** MIT
 - **Copyright:** Copyright (c) 2026, Yaroslav Ishkov. All rights reserved.
 - **Project URL:** [https://github.com/TermoRadiactiveCat/python-winmtp](https://github.com/TermoRadiactiveCat/python-winmtp)

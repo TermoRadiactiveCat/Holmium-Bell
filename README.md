@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <h1>Holmium Bell v1.0.8 (micro update 01A56)</h1>
+  <h1>Holmium Bell v1.0.8 (micro update 01A57)</h1>
   <p><b>A fast, minimalist, Windows-only commercial file manager built with Python & PySide2.</b></p>
 
   <p>
@@ -46,6 +46,9 @@
 - **File (Content) Search** - A search system (Ctrl+Shift+S) for finding occurrences of entereted text on inner file data, has been implemented and integrated into the file redactor. Navigation between matches is performed using the F3 (forward) and Shift+F3 (backward) key combinations.
 - **Redactor Lines Panel** - A side panel that displays the line number for each row in the file editor.
 - **Reset MTP Session** - Ctrl+Shift+R RESET_MTP_SESSION key combination is used to force the termination of COM threads (works only in the event of errors).
+- **TaskBar Progress** - Progress display on the taskbar: green for an ongoing process, red for an error.
+- **Quiet Mode** - Ctrl+Shift+Q HOLMIUM_QUIET_MODE/Quiet mode that suppresses the display of errors (MessageWindow), showing only those at the CRITICAL level.
+- **System tray** - Application icon display on the system tray + context menu with close and hide buttons.
 
 ### ✨ Key Features
 - **Blazing Fast** — Instant folder opening with tens of thousands of files (built on QListView + background threads).
@@ -60,6 +63,9 @@
 - **HACM/ACM (YPACMv2)** — Custom access color marking for system folders and files (*Settings → Enable ACM*).
 - **Bulk Rename** - Bulk renaming for selected files group with support templates.
 - **File (Content) Search** - A search system (Ctrl+Shift+S) for finding occurrences of entereted text has been implemented and integrated into the file redactor. Navigation between matches is performed using the F3 (forward) and Shift+F3 (backward) key combinations.
+- **TaskBar Progress** - Progress display on the taskbar: green for an ongoing process, red for an error.
+- **Quiet Mode** - Ctrl+Shift+Q HOLMIUM_QUIET_MODE/Quiet mode that suppresses the display of errors (MessageWindow), showing only those at the CRITICAL level.
+- **System tray** - Application icon display on the system tray + context menu with close and hide buttons.
 
 ### 📦 Installation & Usage
 1. Go to the [Releases](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases) page.
@@ -78,6 +84,9 @@
 6. [Holmium Bell v1.0.5](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.5)
 7. [Holmium Bell v1.0.6](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.6)
 8. [Holmium Bell v1.0.7](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.7)
+9. [Holmium Bell v1.0.8](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.8)
+
+10. [Holmium Bell v1.0.8-01A56](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.8-01A56)
 
 > **Note for macOS/Linux:** Not supported. The primary target is Windows 7/8/10/11.
 
@@ -118,6 +127,9 @@ For commercial licensing inquiries, bug reports, or feature requests:
 - **Поиск по содержимому** - Поисковая система вхождений на основе введённого текста по внутренним данным файлов, интегрированная в файловый (текстовый) редактор. Навигация (прыжок по выделениям) осуществляется комбинацией клавиш Ctrl+Shift+S (вызов поискового виджета), F3 - вперёд, Shift+F3 - назад.
 - **Нумерация строк (Текстовый редактор)** - Боковая панель с порядковой нумерацией строк в редакторе.
 - **Сброс COM потоков (Reset MTP Session)** - Комбинация клавиш Ctrl+Shift+R для принудительного завершения MTP сессии в случае зависаний, долгих откликов и т.д. Работает только после возникновения ошибок в целях безопасности.
+- **Прогресс на панели задач** - Отображение прогресса на кнопке запуска: зелёный - идёт процесс, красный - ошибка.
+- **Тихий режим (Quiet Mode)** - Отображает только критические ошибки (CRITICAL level), блокируя сообщения более низкого уровня.
+- **Системный трей** - Отображение значка приложения в системном трее + контекстное меню с выходом и скрытием окна.
 
 ### ✨ Ключевые возможности
 - **Молниеносная скорость** — Мгновенное открытие папок с десятками тысяч файлов (на базе QListView и фоновых потоков).
@@ -132,6 +144,9 @@ For commercial licensing inquiries, bug reports, or feature requests:
 - **HACM/ACM (YPACMv2)** — Пользовательская цветовая маркировка прав доступа для системных папок и файлов (*Настройки → Включить ACM*).
 - **Групповая замена (Bulk Renaming)** - Групповое переименовывание выделенных файлов, по заданным шаблонам.
 - **Поиск по содержимому** - Поисковая система вхождений на основе введённого текста по внутренним данным файлов, интегрированная в файловый (текстовый) редактор. Навигация (прыжок по выделениям) осуществляется комбинацией клавиш Ctrl+Shift+S (вызов поискового виджета), F3 - вперёд, Shift+F3 - назад.
+- **Прогресс на панели задач** - Отображение прогресса на кнопке запуска: зелёный - идёт процесс, красный - ошибка.
+- **Тихий режим (Quiet Mode)** - Отображает только критические ошибки (CRITICAL level), блокируя сообщения более низкого уровня.
+- **Системный трей** - Отображение значка приложения в системном трее + контекстное меню с выходом и скрытием окна.
 
 ### 📦 Установка и использование
 1. Перейдите на страницу [Релизов](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases).
@@ -150,6 +165,9 @@ For commercial licensing inquiries, bug reports, or feature requests:
 6. [Holmium Bell v1.0.5](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.5)
 7. [Holmium Bell v1.0.6](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.6)
 8. [Holmium Bell v1.0.7](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.7)
+9. [Holmium Bell v1.0.8](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.8)
+
+10. [Holmium Bell v1.0.8-01A56](https://github.com/TermoRadiactiveCat/Holmium-Bell/releases/v1.0.8-01A56)
 
 > **Примечание для macOS/Linux:** Не поддерживается. Основная цель — Windows 7/8/10/11.
 
